@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-charcoal: #111827;
+  --color-off-white: #F9FAFB;
+  --color-solar-gold: #F59E0B;
+  --color-solar-green: #10B981;
+  --font-family-sans: 'Inter', sans-serif;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-off-white text-charcoal font-sans antialiased;
+  font-family: var(--font-family-sans);
+}
+
+h1, h2, h3 {
+  font-weight: 800; /* Bold for confidence */
+}
+
+.transition-all {
+  transition: all 0.3s ease;
+}
